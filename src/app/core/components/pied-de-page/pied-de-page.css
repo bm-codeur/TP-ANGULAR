@@ -5,7 +5,7 @@
   background:
     radial-gradient(900px 340px at 20% 0%, rgba(79,172,254,.28), transparent 55%),
     radial-gradient(900px 340px at 80% 20%, rgba(168,85,247,.25), transparent 60%),
-    linear-gradient(135deg, #0b1220 0%, #101b34 45%, #0b1220 100%);
+    linear-gradient(135deg, #e600ff 0%, #ff00d4 45%, hsl(320, 100%, 50%) 100%);
   border-top: 1px solid rgba(255,255,255,.10);
 }
 
